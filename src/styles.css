@@ -1,0 +1,34 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #090d16;
+  color: #e2e8f0;
+}
+body { margin: 0; }
+.container { max-width: 1120px; margin: 0 auto; padding: 24px; display: flex; flex-direction: column; gap: 18px; }
+.header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
+h1 { margin: 0; font-size: 1.65rem; }
+.subtitle { margin: 4px 0 0; color: #94a3b8; font-size: 0.9rem; }
+.presets, .gate-palette, .circuit-strip { display: flex; flex-wrap: wrap; gap: 8px; }
+.card { background: #111827; border: 1px solid #1f2937; border-radius: 12px; padding: 16px; }
+.toolbar { display: flex; flex-direction: column; gap: 12px; }
+.row { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+.row.between { justify-content: space-between; }
+.btn { border: 1px solid #334155; background: #1e293b; color: #e2e8f0; padding: 7px 12px; border-radius: 8px; cursor: pointer; font-size: 0.85rem; }
+.btn.primary { background: #2563eb; border-color: #3b82f6; color: #fff; }
+.btn.gate.two { border-color: #7c3aed; background: #2e1065; }
+.btn.danger { border-color: #7f1d1d; background: #450a0a; }
+.chip { background: #0f172a; border: 1px solid #38bdf8; color: #bae6fd; border-radius: 999px; padding: 4px 10px; font-size: 0.8rem; cursor: pointer; }
+.bloch-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; }
+.bloch-card { background: #111827; border: 1px solid #1f2937; border-radius: 12px; padding: 14px; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.bloch-header { width: 100%; display: flex; justify-content: space-between; align-items: center; }
+.badge { font-size: 0.72rem; padding: 2px 8px; border-radius: 999px; }
+.badge.pure { background: #064e3b; color: #6ee7b7; }
+.badge.entangled { background: #4c1d95; color: #ddd6fe; }
+.bloch-svg { width: 220px; height: 220px; cursor: grab; user-select: none; }
+.bloch-metrics { font-size: 0.78rem; color: #94a3b8; display: flex; flex-direction: column; align-items: center; }
+.prob-list { display: flex; flex-direction: column; gap: 8px; margin-top: 10px; }
+.prob-row { display: grid; grid-template-columns: 60px 130px 1fr 110px; align-items: center; gap: 10px; font-size: 0.85rem; }
+.bar-bg { background: #1e293b; height: 10px; border-radius: 999px; overflow: hidden; }
+.bar-fill { background: linear-gradient(90deg, #38bdf8, #818cf8); height: 100%; }
+.muted { color: #64748b; font-size: 0.85rem; }
